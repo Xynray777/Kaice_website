@@ -1,0 +1,6 @@
+{
+  "name": "四川锴策内部智能化综合网关",
+  "description": "四川锴策私域流量智能化综合控制网关，支持智能AI朋友圈文案生成、引流数据报表展示及Kathy智能AI私域对话。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
